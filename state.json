@@ -1,5 +1,6 @@
 {
   "available": false,
   "lastAlert": null,
-  "consecutiveAvailable": 0
+  "consecutiveAvailable": 0,
+  "lastBlindAlert": "2026-11-17T08:34:00.117Z"
 }
